@@ -494,8 +494,7 @@ section {
 
 }
 
-.closing-statement {
-    color: #ffffff;
+.closing .closing-content .closing-statement {
+    color: #ffffff !important;
 }
-
 
